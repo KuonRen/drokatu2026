@@ -24,13 +24,15 @@ def move_test():
     drone.hover(1)
     drone.move_distance(0, 0, -0.5, 0.5)  # 下降
     drone.hover(1)
-    drone.move_distance(1.12, 0, 0, 0.5)  # 前進
+    drone.move_distance(1.12, 0.1, 0, 0.5)  # 前進
     drone.hover(1)
     drone.move_distance(0, 0.2, 0, 0.5)  # 左移動
     drone.hover(1)
     drone.move_distance(1.5, 0, 0, 0.3)  # 前進
 
     # Ⅱ．タワー&ブラインド
+    drone.move_distance(0, 0, 0.5, 0.5)  # 上昇
+    drone.hover(1)
     drone.move_distance(0, -0.8, 0, 0.5)  # 右移動
     drone.hover(1)
     drone.move_distance(1.3, 0, 0, 0.5)  # 前進
