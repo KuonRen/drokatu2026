@@ -29,15 +29,17 @@ def move_test():
     drone.move_distance(0, 0.2, 0, 0.5)  # 左移動
     drone.hover(1)
     drone.move_distance(1.5, 0, 0, 0.3)  # 前進
+    drone.hover(1)
 
     # Ⅱ．タワー&ブラインド
-    drone.move_distance(0, 0, 0.5, 0.5)  # 上昇
+    drone.move_distance(0, 0, -0.5, 0.5)  # 上昇
     drone.hover(1)
     drone.move_distance(0, -0.8, 0, 0.5)  # 右移動
     drone.hover(1)
     drone.move_distance(1.3, 0, 0, 0.5)  # 前進
     drone.hover(1)
     drone.move_distance(0, 0.55, 0, 0.5) # 左移動
+    drone.hover(1)
 
     # 着陸
     print("[Ⅲ-07] 着陸指令", flush=True)
