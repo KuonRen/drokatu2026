@@ -31,7 +31,7 @@ def move_test():
     drone.move_distance(1.5, 0, 0, 0.3)  # 前進
 
     # Ⅱ．タワー&ブラインド
-    drone.move_distance(0, 0, 0.5, 0.5)  # 上昇
+    drone.move_distance(0, 0, -0.5, 0.5)  # 上昇
     drone.hover(1)
     drone.move_distance(0, -0.8, 0, 0.5)  # 右移動
     drone.hover(1)

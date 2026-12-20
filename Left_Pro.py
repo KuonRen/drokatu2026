@@ -20,9 +20,9 @@ def move_test():
     # 実際に飛行するコード
 
     # Ⅰ．ドリブルチャレンジ
-    drone.move_distance(0.6, 0, 0, 0.5)  # 前進
+    drone.move_distance(0.4, 0, 0, 0.5)  # 前進
     drone.hover(1)
-    drone.move_distance(0, 0, 0.5, 0.5)  # 下降
+    drone.move_distance(0, 0, -0.5, 0.5)  # 下降
     drone.hover(1)
     drone.move_distance(1.12, -0.1, 0, 0.5)  # 前進
     drone.hover(1)
